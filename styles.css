@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;  /* Color de fondo general */
+}
+
+header {
+    background-color: #FFDDB7; /* Color de fondo del encabezado */
+    color: #333; /* Color del texto en el encabezado */
+    padding: 10px 0; /* Espaciado interno del encabezado */
+    width: 100%;
+    z-index: 1000; /* Asegura que esté por encima del contenido */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    margin-right: 20px; /* Espaciado izquierdo del logo */
+}
+
+.nav-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+.nav-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.nav-links ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links ul li {
+    margin-left: 20px; /* Espacio entre elementos del menú */
+}
+
+.nav-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease; /* Transición suave para el color del texto */
+    padding: 10px;
+}
+
+.nav-links ul li a:hover {
+    color: #ff6f61; /* Color al pasar el mouse */
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff6f61;
+    text-decoration: underline;
+}
+main {
+    min-height: calc(100vh - 300px); /* Calcula el alto mínimo para evitar superposición */
+}
+#Como-llegar {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+}
+
+h2 {
+    color: #ff6f61;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #ff6f61;
+    transition: color 0.3s;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #ff6f61;
+    color: white;
+}
+
+footer {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Estilos adicionales si son necesarios */
+#marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+}
+#marquee-container img {
+    margin-right: 0px; /* Espacio entre imágenes */
+    width: 400px; /* Adjust this value to change the width of the images */
+    height: 400px; /* Adjust this value to change the height of the images */
+    object-fit: cover; /* Maintain aspect ratio, fill the element */
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #333;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: #fff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    transition: background-color 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #EDAB12;
+    color: black;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.image-container {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.text-container {
+    flex: 1;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form label {
+    margin-top: 1rem;
+}
+
+form input, form textarea {
+    width: 80%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+form button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #EDAB12;   
+    color: white;                
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #EDAB12;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links a {
+        padding: 10px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .image-container, .text-container {
+        margin-right: 0;
+    }
+}
